@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Protección de Datos Personales y Ética Digital - Infografía</title>
+  <style>
+    :root{
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --accent:#204f8b;
+      --muted:#6b7280;
+      --green:#1f8a70;
+      --danger:#d65a3e;
+      --radius:14px;
+      --maxw:960px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0b1220;-webkit-font-smoothing:antialiased}
+
+    .wrap{max-width:var(--maxw);margin:32px auto;padding:20px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:20px}
+
+    header{display:flex;align-items:flex-start;gap:16px}
+    .logo{width:84px;height:84px;border-radius:12px;background:linear-gradient(180deg,var(--accent),#3a6fb6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    h1{margin:0;font-size:22px;color:var(--accent)}
+    p.lead{margin:8px 0 0;color:var(--muted);line-height:1.4}
+
+    /* Card style */
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 6px 18px rgba(12,18,33,0.06)}
+
+    /* Left column
+    -------------------------------------------------- */
+    .left .section{margin-bottom:14px}
+    .section h2{margin:0 0 8px;font-size:16px;color:#0b1220}
+    .section p{margin:0;color:var(--muted);line-height:1.45}
+
+    .principios{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .principio{flex:1 1 calc(50% - 8px);background:#fbfdff;padding:10px;border-radius:10px;border:1px solid rgba(11,18,32,0.04)}
+    .principio strong{display:block;margin-bottom:6px;color:var(--accent)}
+
+    .list-icons{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+    .list-icons .item{display:flex;gap:8px;align-items:flex-start}
+    .badge{width:36px;height:36px;border-radius:8px;background:rgba(32,79,139,0.08);display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:600}
+    .muted{color:var(--muted)}
+
+    /* Right column - summary */
+    .summary{position:sticky;top:24px}
+    .summary h3{margin:0 0 8px;color:var(--accent)}
+    .summary .box{display:flex;gap:10px;align-items:center;padding:12px;border-radius:10px;border:1px solid rgba(11,18,32,0.04);background:#fbfdff}
+    .small{font-size:13px}
+
+    .risks{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}
+    .risk{padding:8px;border-radius:8px;border:1px solid rgba(11,18,32,0.04);background:#fff}
+    .good-practices ol{margin:0;padding-left:18px;color:var(--muted)}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .grid{grid-template-columns:1fr;}
+      .logo{width:64px;height:64px}
+      .summary{position:static}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="grid">
+      <div class="left">
+        <header class="card">
+          <div style="display:flex;gap:16px;align-items:center">
+            <div class="logo">DATOS</div>
+            <div>
+              <h1>Protección de Datos Personales y Ética Digital</h1>
+              <p class="lead">Privacidad, derechos y responsabilidad en la era digital</p>
+            </div>
+          </div>
+        </header>
+
+        <section class="card section" aria-labelledby="que-son">
+          <h2 id="que-son">¿Qué son los datos personales?</h2>
+          <p class="muted">Toda información que permite identificar directa o indirectamente a una persona. Ejemplos: nombre, número de documento, dirección, teléfono, correo, fotografías, historial médico o ubicación.</p>
+        </section>
+
+        <section class="card section" aria-labelledby="principios">
+          <h2 id="principios">Principios de protección de datos</h2>
+
+          <div class="principios">
+            <div class="principio"><strong>Consentimiento</strong> El titular autoriza el uso de sus datos.</div>
+            <div class="principio"><strong>Finalidad</strong> Los datos se emplean solo para el propósito declarado.</div>
+            <div class="principio"><strong>Seguridad</strong> Garantizar confidencialidad e integridad.</div>
+            <div class="principio"><strong>Transparencia</strong> El titular puede conocer y controlar el uso de su información.</div>
+            <div class="principio"><strong>Proporcionalidad</strong> Sólo se recopila lo estrictamente necesario.</div>
+          </div>
+        </section>
+
+        <section class="card section" aria-labelledby="marco-legal">
+          <h2 id="marco-legal">Marco legal</h2>
+          <p class="muted"><strong>Perú:</strong> Ley N.º 29733 – Ley de Protección de Datos Personales; D.S. N.º 003-2013-JUS – Reglamento de la ley.</p>
+          <p class="muted"><strong>Internacional:</strong> Reglamento General de Protección de Datos (GDPR); Principios de Privacidad de la OCDE.</p>
+        </section>
+
+        <section class="card section" aria-labelledby="etica">
+          <h2 id="etica">Dimensión ética</h2>
+          <p class="muted">La protección de datos personales es un compromiso moral con la autonomía y la dignidad humana. Usar información ajena para manipular, discriminar o controlar vulnera principios básicos de respeto y justicia. La ética digital exige transparencia y responsabilidad en cada proceso.</p>
+        </section>
+
+        <section class="card section" aria-labelledby="riesgos">
+          <h2 id="riesgos">Riesgos comunes</h2>
+          <div class="list-icons">
+            <div class="item"><div class="badge">1</div><div><strong>Robo de identidad</strong><div class="muted">Apropiación indebida de datos personales.</div></div></div>
+            <div class="item"><div class="badge">2</div><div><strong>Phishing</strong><div class="muted">Engaños para obtener credenciales o información sensible.</div></div></div>
+            <div class="item"><div class="badge">3</div><div><strong>Filtraciones</strong><div class="muted">Exposición no autorizada de bases de datos.</div></div></div>
+            <div class="item"><div class="badge">4</div><div><strong>Rastreo no consentido</strong><div class="muted">Recopilación abusiva de información.</div></div></div>
+            <div class="item"><div class="badge">5</div><div><strong>Manipulación algorítmica</strong><div class="muted">Uso de datos para influir decisiones.</div></div></div>
+          </div>
+        </section>
+
+        <section class="card section" aria-labelledby="practicas">
+          <h2 id="practicas">Buenas prácticas</h2>
+          <div class="good-practices muted">
+            <ol>
+              <li>Leer las políticas de privacidad antes de aceptar.</li>
+              <li>No compartir información sensible en entornos inseguros.</li>
+              <li>Crear contraseñas seguras y únicas para cada cuenta.</li>
+              <li>Configurar la privacidad en redes y aplicaciones.</li>
+              <li>Mantener sistemas y antivirus actualizados.</li>
+              <li>Denunciar ante la Autoridad Nacional de Protección de Datos Personales cualquier uso indebido.</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="card section" aria-labelledby="conclusion">
+          <h2 id="conclusion">Conclusión</h2>
+          <p class="muted">La protección de los datos personales es una responsabilidad ética y legal. Respetar la privacidad fortalece la confianza, la seguridad y la convivencia digital responsable. La educación y la conciencia digital son la base para una sociedad informada y segura.</p>
+        </section>
+
+      </div>
+
+      <aside class="summary">
+        <div class="card">
+          <h3>Resumen rápido</h3>
+          <div class="box small">
+            <div style="flex:1">
+              <strong>Objeto:</strong>
+              <div class="muted">Garantizar privacidad y uso responsable de datos personales en entornos digitales.</div>
+              <strong style="margin-top:8px;display:block">Herramientas y marco:</strong>
+              <div class="muted">Referencias legales (Perú y GDPR) y principios éticos.</div>
+            </div>
+          </div>
+
+          <h3 style="margin-top:12px">Riesgos</h3>
+          <div class="risks">
+            <div class="risk"><strong>Robo de identidad</strong><div class="muted small">Uso indebido de datos.</div></div>
+            <div class="risk"><strong>Phishing</strong><div class="muted small">Fraudes de credenciales.</div></div>
+            <div class="risk"><strong>Filtraciones</strong><div class="muted small">Exposición masiva de información.</div></div>
+            <div class="risk"><strong>Rastreo</strong><div class="muted small">Seguimiento no consentido.</div></div>
+          </div>
+
+          <h3 style="margin-top:12px">Recomendaciones</h3>
+          <div style="margin-top:8px" class="muted small">
+            • Leer políticas de privacidad<br>
+            • Usar contraseñas fuertes<br>
+            • Configurar privacidad en apps<br>
+            • Mantener dispositivos actualizados
+          </div>
+
+          <footer style="margin-top:14px">Fuente: Ley N.º 29733; D.S. N.º 003-2013-JUS; GDPR. Año 2025</footer>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
